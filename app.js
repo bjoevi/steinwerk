@@ -1,7 +1,7 @@
 'use strict';
 /* Steinwerk 2.0 – LEGO-Sets erfassen, Teile abhaken, Anleitungen finden, Geräte abgleichen */
 (() => {
-const VERSION = '2.0';
+const VERSION = '2.1';
 const RB = 'https://rebrickable.com/api/v3/lego';
 const S = { key: '', sets: {}, themes: {}, tomb: {}, gh: '', gist: '', lastSync: 0 };
 const UI = { view: 'sets', key: 'sets', lastTab: 'sets', cur: null, dtab: 'parts', scroll: {},
@@ -227,7 +227,7 @@ function vSets() {
   const all = Object.values(S.sets);
   const left = S.gh ? `<a class="nbb syncb" id="syncb" href="#einstellungen" aria-label="Abgleich-Status">${I.cloud}</a>` : '';
   const right = S.key ? `<button class="nbb" data-act="addsheet" aria-label="Set hinzufügen">${I.plus}</button>` : '';
-  const h = nav('Meine Sets', { left, right });
+  const h = nav('Meine Sets', { left, right }) + '<div class="wrap"><img class="banner" src="steinwerk-header.svg" alt="Steinwerk – Sets erfassen, Teile finden, alles wieder aufbauen" width="1200" height="400" decoding="async"></div>';
   if (!S.key && !all.length) return h + `<section class="wrap"><div class="empty">${I.brick}<h2>Los geht's in zwei Minuten</h2>
     <ol class="steps"><li>Kostenloses Konto bei <a href="https://rebrickable.com/signup/" target="_blank" rel="noopener">rebrickable.com</a> anlegen.</li>
     <li>Unter <a href="https://rebrickable.com/api/" target="_blank" rel="noopener">rebrickable.com/api</a> „Generate new API key“ wählen.</li>
