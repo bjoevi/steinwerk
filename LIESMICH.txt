@@ -1,0 +1,44 @@
+STEINWERK 2.0 – UMZUG AUF steinwerk.schlauden.de
+=================================================
+
+Inhalt dieses Pakets (alles gehört in denselben Ordner):
+  index.html, app.css, app.js, sw.js, manifest.webmanifest,
+  icon-192.png, icon-512.png, apple-touch-icon.png, .htaccess
+
+WICHTIG VOR DEM UMZUG
+Die Sammlung liegt im Browser und gehört zur Internetadresse. Unter der neuen
+Adresse startet Steinwerk deshalb zunächst leer. So nimmst du alles mit:
+  a) Mit Abgleich (empfohlen): In der alten App (bjoevi.github.io/steinwerk)
+     unter Einstellungen → Geräte abgleichen → „Jetzt abgleichen“ tippen.
+     In der neuen App denselben GitHub-Schlüssel eintragen – Sammlung und
+     Rebrickable-Schlüssel kommen automatisch.
+  b) Ohne Abgleich: In der alten App „Sicherung herunterladen“, in der neuen
+     App „Sicherung einspielen“ und den Rebrickable-Schlüssel neu eintragen.
+
+1. SUBDOMAIN ANLEGEN
+   Im Kundenmenü deines Hosters die Subdomain „steinwerk“ für schlauden.de
+   anlegen und ihr einen eigenen Ordner zuweisen (z. B. /steinwerk).
+
+2. SSL-ZERTIFIKAT AKTIVIEREN
+   Für steinwerk.schlauden.de ein (kostenloses) Let's-Encrypt-Zertifikat
+   einschalten. Ohne HTTPS funktionieren Installation als App, Kamera und
+   Offline-Betrieb nicht.
+
+3. DATEIEN HOCHLADEN
+   Alle Dateien per FTP/SFTP (z. B. FileZilla) oder Dateimanager des Hosters
+   in den Ordner der Subdomain laden. Achtung: „.htaccess“ beginnt mit einem
+   Punkt und ist in manchen Programmen versteckt – bitte mit hochladen.
+   (Bei nginx-Hostern wird die .htaccess ignoriert; die App läuft trotzdem.)
+
+4. TESTEN
+   https://steinwerk.schlauden.de öffnen. In Einstellungen → Geräte abgleichen
+   den GitHub-Schlüssel eintragen (siehe oben).
+
+5. AUF DIE GERÄTE BRINGEN
+   iPhone: in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
+   Alte Home-Bildschirm-Verknüpfung (github.io) danach löschen.
+   Mac/PC: in Chrome oder Edge über das Installieren-Symbol der Adressleiste.
+
+UPDATES
+Neue Versionen einfach drüberkopieren. Die App holt sich beim nächsten Öffnen
+automatisch den neuen Stand.
